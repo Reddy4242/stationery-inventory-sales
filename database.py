@@ -9,7 +9,8 @@ def connect_database():
     ping_result = client_variable.admin.command("ping")
     
 
-    database = client_variable["stationery_shop"]
+    database_name = os.environ.get("MONGODB_DATABASE", "stationery_shop")
+    database = client_variable[database_name]
     return database
 
 def save_products(database, inventory):
