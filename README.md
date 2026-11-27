@@ -1,4 +1,4 @@
-# Stationery Shop Inventory and Sales Management 
+# Stationery Shop Inventory and Sales Management
 
 A Python and Flask app for stationery shop owners to manage products, record sales, and update stock when deliveries arrive. Product and sales data are stored in MongoDB Atlas.
 
@@ -22,16 +22,16 @@ The free hosting service may take about a minute to wake up after inactivity. Th
 - Shop-owner login and logout with protected pages and APIs.
 
 ## Setup (Windows PowerShell)
-- Python installed; tested with Python 3.14. 
+- Python installed; tested with Python 3.14.
 - A MongoDB Atlas cluster and database user, with your connection IP allowed in Atlas.
-- PowerShell opened in the project folder. 
+- PowerShell opened in the project folder.
 
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
 
-## Run the app 
+## Run the app
 Run the following commands in one PowerShell session. The website login credentials are separate from your MongoDB credentials.
 
 ```powershell
