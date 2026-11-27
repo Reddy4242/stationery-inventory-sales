@@ -1,0 +1,110 @@
+body {
+
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    color: #222;
+    margin: 0;
+    padding: 24px;
+
+}
+
+a {
+
+    display: inline-block;
+    margin-right: 12px;
+    margin-bottom: 12px;
+    padding: 10px 14px;
+    background-color: #2563eb;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+
+}
+
+a:hover {
+
+    background-color: #1d4ed8;
+
+}
+
+
+
+
+
+
+table {
+
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    margin-top: 16px;
+
+}
+
+th,
+td {
+
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+
+    background-color: #e2e8f0;
+    font-weight: bold;
+
+}
+
+form {
+
+    max-width: 480px;
+    background-color: white;
+    padding: 24px;
+    border-radius: 8px;
+    width: 100%;
+    box-sizing: border-box;
+
+}
+
+label {
+
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+
+}
+
+input {
+
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    margin-bottom: 16px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+
+}
+
+button {
+
+    background-color: #2563eb;
+    color: white;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+
+}
+
+button.hover {
+
+    background-color: #1d4ed8;
+
+}
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}

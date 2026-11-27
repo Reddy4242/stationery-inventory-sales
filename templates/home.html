@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stationery Shop</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+    <h1>Stationery Shop Inventory and Sales</h1>
+    <p>Manage products, sales, and deliveries</p>
+    <h2>Sales Summary</h2>
+
+    {% if sales_summary == "No sales recorded yet" %}
+    <p> {{ "No sales recorded yet" }} </p>
+
+    {% else %}
+    <p>Total revenue: {{ sales_summary["total_revenue"] }} </p>
+    <p>Average sale value: {{ sales_summary["average_sale_value"] }} </p>
+
+    {% endif %}
+
+    <h2>Low-Stock Products (5 or less)</h2>
+    {% if low_stock_products %}
+    <ul>
+        {% for product in low_stock_products %}
+
+        <li>
+            <p>Name: {{product["name"]}}</p>
+            <p>Stock: {{product["stock"]}}</p>
+        </li>
+        {% endfor %}
+
+    </ul>
+
+    {%else%}
+    <p>{{"No low stock products"}}</p>
+
+    {% endif %}
+
+
+
+    <a href="/products">View Products</a>
+    <a href="/products/add">Add product</a>
+    <a href="/sales/add">Sell a product</a>
+    <a href="/deliveries/add">Receive a delivery</a>
+    <a href="/sales">Sales history</a>
+    <a href="/catalogue">Practice catalogue</a>
+
+
+    <form method="POST" action="/logout">
+        <button type="submit">Log out</button>
+    </form>
+</body>
+
+</html>

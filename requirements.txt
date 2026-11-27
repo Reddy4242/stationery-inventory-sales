@@ -1,0 +1,7 @@
+
+Flask
+pymongo
+numpy
+pandas
+requests
+beautifulsoup4

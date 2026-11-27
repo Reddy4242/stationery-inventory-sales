@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+shop_data.json
+inventory_export.csv
+sales_report.csv

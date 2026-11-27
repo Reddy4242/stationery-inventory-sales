@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+    <h1>Products</h1>
+    <a href="/">Home</a>
+
+    {% for message in get_flashed_messages() %}
+    <p>{{ message }}</p>
+    {% endfor %}
+
+    <div class="table-container">
+        <table>
+            <tr>
+                <th>Product ID</th>
+                <th>Name </th>
+                <th>Price</th>
+                <th>Stock</th>
+            </tr>
+            {% for product in inventory.values() %}
+            <tr>
+                <td>{{ product["product_id"] }}</td>
+                <td>{{ product["name"] }}</td>
+                <td>{{ product["price"] }}</td>
+                <td>{{ product["stock"] }}</td>
+            </tr>
+            {% endfor %}
+        </table>
+    </div>
+</body>
+
+</html>

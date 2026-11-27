@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Product</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+    <h1>Add product</h1>
+
+    {% if message %}
+    <p>{{message}}</p>
+    {% endif %}
+
+    <form method="post" action="/products/add">
+
+        <label for="product_id">Product ID</label>
+        <input id="product_id" name="product_id" type="text" required>
+
+        <label for="name_id">Name</label>
+        <input id="name_id" name="name" type="text" required>
+
+        <label for="price_id">Price</label>
+        <input id="price_id" name="price" type="number" min="1" step="1" required>
+
+        <label for="stock_id">Stock</label>
+        <input id="stock_id" name="stock" type="number" min="0" step="1" required>
+
+        <button id="button_id" type="submit">Add product</button>
+
+    </form>
+    <a href="/">Home</a>
+</body>
+
+</html>

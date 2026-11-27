@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sales history</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+    <h1>Sales history</h1>
+    <a href="/">Home</a>
+
+    {% for message in get_flashed_messages() %}
+    <p>{{ message }}</p>
+    {% endfor %}
+
+    <div class="table-container">
+        <table>
+            <tr>
+                <th>Product Id</th>
+                <th>Quantity</th>
+                <th>Unit price</th>
+                <th>Total</th>
+                <th>Sold_at</th>
+            </tr>
+
+
+
+            {% for sale in sales %}
+            <tr>
+                <td>{{ sale["product_id"] }}</td>
+                <td>{{ sale["quantity"] }}</td>
+                <td>{{ sale["unit_price"] }}</td>
+                <td>{{ sale["total"] }}</td>
+                <td>{{ sale["sold_at"] }}</td>
+            </tr>
+            {% endfor %}
+
+        </table>
+    </div>
+</body>
+
+</html>

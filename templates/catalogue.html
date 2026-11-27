@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice book catalogue</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+    <h1>Practice book catalogue</h1>
+    <a href="/">Home</a>
+    <p>Demo catalogue from Books to Scrape. Prices are fictional and shown in GBP</p>
+
+    <div class="table-container">
+        <table>
+            <tr>
+                <th>Name</th>
+                <th>Price</th>
+            </tr>
+            {% for product in catalogue_products%}
+            <tr>
+                <td>{{product["name"]}}</td>
+                <td>{{product["price"]}}</td>
+            </tr>
+            {% endfor %}
+        </table>
+    </div>
+</body>
+
+</html>
