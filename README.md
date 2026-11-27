@@ -5,6 +5,15 @@
 Description:
 A Python and Flask app for stationery shop owners to manage products, record sales, and update stock when deliveries arrive. Product and sales data are stored in MongoDB Atlas
 
+## Live demo
+
+[Open the application](https://stationery-inventory-sales.onrender.com)
+
+- Demo username: `stationery_demo_user`
+- Demo password: `REDDI4242`
+
+The free hosting service may take about a minute to wake up after inactivity. This demo uses a separate database from the local shop data.
+
 ## Features 
 - Add products with validation.
 - Record sales and prevent insufficient-stock sales.
