@@ -1,7 +1,5 @@
-
 from datetime import datetime
-from uuid import uuid4 
-
+from uuid import uuid4
 
 
 def sell_product(product, sale_quantity, sales):
@@ -9,7 +7,7 @@ def sell_product(product, sale_quantity, sales):
         return "Quantity must be greater than zero"
 
     elif sale_quantity <= product["stock"]:
-        stock_left = product["stock"] - sale_quantity 
+        stock_left = product["stock"] - sale_quantity
         product["stock"] = stock_left
         sale_total = product["price"] * sale_quantity
         current_datetime=datetime.now()

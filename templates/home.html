@@ -18,7 +18,7 @@
 
     {% else %}
     <p>Total revenue: {{ sales_summary["total_revenue"] }} </p>
-    <p>Average sale value: {{ sales_summary["average_sale_value"] }} </p>
+    <p>Average sale value: {{ "%.2f"|format(sales_summary["average_sale_value"]) }} </p>
 
     {% endif %}
 
@@ -39,7 +39,6 @@
     <p>{{"No low stock products"}}</p>
 
     {% endif %}
-
 
 
     <a href="/products">View Products</a>

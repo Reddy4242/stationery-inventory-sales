@@ -31,6 +31,8 @@
                 <td>{{ product["price"] }}</td>
                 <td>{{ product["stock"] }}</td>
             </tr>
+            {% else %}
+            <tr><td colspan="4">No products added yet.</td></tr>
             {% endfor %}
         </table>
     </div>

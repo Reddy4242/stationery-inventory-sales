@@ -19,13 +19,12 @@
     <div class="table-container">
         <table>
             <tr>
-                <th>Product Id</th>
+                <th>Product ID</th>
                 <th>Quantity</th>
                 <th>Unit price</th>
                 <th>Total</th>
-                <th>Sold_at</th>
+                <th>Sold at</th>
             </tr>
-
 
 
             {% for sale in sales %}
@@ -34,8 +33,10 @@
                 <td>{{ sale["quantity"] }}</td>
                 <td>{{ sale["unit_price"] }}</td>
                 <td>{{ sale["total"] }}</td>
-                <td>{{ sale["sold_at"] }}</td>
+                <td>{{ sale["sold_at"][:19]|replace("T", " ") }}</td>
             </tr>
+            {% else %}
+            <tr><td colspan="5">No sales recorded yet.</td></tr>
             {% endfor %}
 
         </table>

@@ -1,9 +1,6 @@
-
-
 import csv
 import numpy as np
 import pandas as pd
-
 
 
 def export_sales_to_csv(sales):
@@ -21,14 +18,14 @@ def daily_sales_total(sales):
     if sales_dataframe.empty:
         return "No sales recorded yet"
 
-    sales_dataframe["sold_at"] = pd.to_datetime(sales_dataframe["sold_at"])
+    sales_dataframe["sold_at"] = pd.to_datetime(sales_dataframe["sold_at"], format="ISO8601")
 
     sales_dataframe["sale_date"] = sales_dataframe["sold_at"].dt.date
     group_date_column = sales_dataframe.groupby("sale_date")
     selected_column = group_date_column["total"]
     daily_revenue = selected_column.sum()
     return daily_revenue
-    
+
 def group_sales(sales):
     returned_dataframe = get_sales_dataframe(sales)
     if returned_dataframe.empty:
@@ -43,7 +40,7 @@ def get_sales_dataframe(sales):
     df = pd.DataFrame(sales)
     return df
 
-    
+
 def get_sales_summary(sales):
     if not sales:
         return "No sales recorded yet"
@@ -55,7 +52,6 @@ def get_sales_summary(sales):
     average_sale_value = float(average_sale_value)
     sale_summary = {"total_revenue": total_revenue, "average_sale_value": average_sale_value}
     return sale_summary
-
 
 
 headers = ("product_id", "name", "price", "stock")
@@ -74,12 +70,12 @@ def get_sold_product_ids(sales):
     for sale in sales:
         product_id = sale["product_id"]
         sold_product_ids.add(product_id)
-    return sold_product_ids    
+    return sold_product_ids
 
 
 def get_low_stock_products(inventory, threshold):
 
-    less_stock_list = [product for product in inventory.values() if product["stock"] <= threshold]   
+    less_stock_list = [product for product in inventory.values() if product["stock"] <= threshold]
     return less_stock_list
 
 
@@ -88,9 +84,6 @@ def get_product_stock(product):
     return product_stock
 
 
-
 def sort_product_by_stock(inventory):
     sorted_items = sorted(inventory.values(), key = get_product_stock)
     return sorted_items
-
-
